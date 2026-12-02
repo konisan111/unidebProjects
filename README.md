@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/konisan111/unidebProjects/refs/heads/main/banner.png?token=GHSAT0AAAAAAESZLZ73U5SYFBOIHDWVYZQO2YQDQQA" alt="DEIK Banner"><br><br>
+  <img src="https://raw.githubusercontent.com/konisan111/unidebProjects/refs/heads/main/banner.png" alt="DEIK Banner"><br><br>
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
   <img src="https://img.shields.io/badge/MATLAB-e16709?style=for-the-badge&logo=mathworks&logoColor=white" alt="MATLAB">
 </p>
