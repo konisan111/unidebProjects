@@ -11,4 +11,4 @@ Welcome to my repository for university assignments, lab exercises, and projects
 ## 📧 Contact
 - **Name:** Katona Konstantin 
 - **Email:** koni111@mailbox.unideb.hu
-- **GitHub:** [@konisan1111](https://github.com/konisan1111
+- **GitHub:** [@konisan1111](https://github.com/konisan1111)
